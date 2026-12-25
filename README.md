@@ -10,10 +10,10 @@
 
 ## Install
 
-Microsoft archived AutoGen. Use this package with an existing AutoGen Core 0.7.5 application. Install the release in a Python 3.12+ environment:
+Microsoft archived AutoGen. Use this package with an existing AutoGen Core 0.7.5 application. Install [the package from PyPI](https://pypi.org/project/farlook-autogen/) in a Python 3.12+ environment:
 
 ```bash
-python -m pip install https://github.com/farlookhq/farlook-autogen/releases/download/v0.1.0/farlook_autogen-0.1.0-py3-none-any.whl
+python -m pip install farlook-autogen
 ```
 
 For the example, set `FARLOOK_API_KEY` in your
