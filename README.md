@@ -1,29 +1,28 @@
 <p align="center">
-  <a href="https://farlook.dev"><img src="banner.png" width="100%" alt="Farlook for AutoGen"></a>
+  <a href="https://farlook.dev"><img src="https://raw.githubusercontent.com/farlookhq/farlook-autogen/master/banner.png" width="100%" alt="Farlook for AutoGen"></a>
 </p>
 
 <p align="center">Give an existing AutoGen agent four tools to find, read and compare web pages.</p>
 
 <p align="center">
-  <strong>AutoGen Core 0.7.5</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
+  <strong>AutoGen Core 0.7.5</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Web tools</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-autogen/blob/master/API.md">21 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
 </p>
 
 ## Install
 
-Microsoft archived AutoGen. Use this package with an existing AutoGen Core 0.7.5 application. From a checkout, use a fresh Python 3.12+ environment:
+Microsoft archived AutoGen. Use this package with an existing AutoGen Core 0.7.5 application. Install the release in a Python 3.12+ environment:
 
 ```bash
-python -m pip install .
-python -m unittest
+python -m pip install https://github.com/farlookhq/farlook-autogen/releases/download/v0.1.0/farlook_autogen-0.1.0-py3-none-any.whl
 ```
 
-The tests use a mock client. For the example, set `FARLOOK_API_KEY` in your
+For the example, set `FARLOOK_API_KEY` in your
 environment to a [workspace key](https://farlook.dev/dashboard/keys) with
 `search` and `extract` access. Live requests use workspace credits.
 
 ## Try it
 
-Run `python example.py` or use the code below. Both work without a language model.
+This example runs without a language model.
 
 ```python
 import asyncio
@@ -42,6 +41,8 @@ asyncio.run(main())
 ```
 
 ## Web tools
+
+Use `farlook_autogen_api` for [all 21 operations](https://github.com/farlookhq/farlook-autogen/blob/master/API.md). Filter `api_tools` by name before passing tools to an agent. The compact interface below keeps responses short.
 
 | Tool | Returns | Scope |
 | :--- | :--- | :--- |
@@ -69,6 +70,13 @@ dates = {"url": "https://www.php.net/", "start": "2026-12-01", "end": "2026-12-2
 page = asyncio.run(compare.run_json(dates, CancellationToken()))
 print(page["from"], page["to"], page["diff"][:500])
 ```
+
+<details>
+<summary><strong>Developer setup and tests</strong></summary>
+
+Run `python -m unittest` in the installed environment. Tests mock HTTP and need no live key.
+
+</details>
 
 <details>
 <summary><strong>Troubleshooting and privacy</strong></summary>
