@@ -1,0 +1,2 @@
+AutoGen mark in banner.png: Microsoft Corporation, https://github.com/microsoft/autogen/blob/main/python/docs/src/_static/images/logo/logo.svg (background removed, cropped and recolored). Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Product names and marks belong to their respective owners. No endorsement is implied.
