@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "farlook-autogen"
-version = "0.1.0"
+version = "0.2.0"
 description = "Farlook web search and extraction for AutoGen"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = ["httpx>=0.28,<1", "farlook-sdk>=0.2,<0.3", "autogen-core==0.7.5"]
+dependencies = ["httpx>=0.28,<1", "farlook-sdk>=0.2,<0.4", "autogen-core==0.7.5"]
 
 authors = [{name = "Farlook"}]
 keywords = ["farlook", "autogen", "web-search", "markdown", "web-archive"]
